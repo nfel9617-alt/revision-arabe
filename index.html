@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة نوفل | باقة التحضير الممتاز في الأدب العربي - بكالوريا</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Tajawal', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        .poem-font { font-family: 'Amiri', serif; font-size: 1.3rem; line-height: 2.2; color: #0f172a; }
+        
+        .tab-content { display: none; animation: fadeIn 0.4s ease-in-out; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .card { background: white; border-radius: 12px; padding: 25px; margin-bottom: 25px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: #1e3a8a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 20px; }
+        
+        .poem-line { display: flex; justify-content: space-between; margin-bottom: 10px; padding: 5px 10px; border-radius: 5px; transition: background 0.3s; }
+        .poem-line:hover { background: #f1f5f9; }
+        .line-number { color: #94a3b8; font-weight: bold; width: 30px; }
+        .hemistich { flex: 1; text-align: center; }
+        
+        /* تنسيق الشعر الحر */
+        .free-verse { text-align: right; padding-right: 40px; margin-bottom: 10px; }
+        
+        .question-list { list-style-type: decimal; margin-right: 20px; }
+        .question-list li { margin-bottom: 12px; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+    <header class="bg-gradient-to-l from-emerald-900 to-teal-800 text-white py-10 px-4 text-center shadow-lg relative">
+        <div class="absolute top-0 right-0 bg-yellow-400 text-emerald-900 font-black py-2 px-6 rounded-bl-2xl shadow-md">منصة نوفل - BAC 2026</div>
+        <h1 class="text-3xl md:text-5xl font-black mb-3 mt-4"><i class="fa-solid fa-book-open-reader ml-3 text-yellow-400"></i>باقة التحضير الممتاز في الأدب العربي</h1>
+        <p class="text-emerald-100 text-lg max-w-3xl mx-auto">مواضيع تدريبية شاملة بمقاييس البكالوريا (بدون حلول) لاختبار الجاهزية القصوى للامتحان.</p>
+    </header>
+
+    <div class="container mx-auto px-4 mt-8">
+        <div class="flex flex-wrap justify-center gap-3">
+            <button onclick="switchTab('topic1')" class="nav-btn bg-emerald-600 text-white border-2 border-emerald-600 px-6 py-3 rounded-xl font-bold transition shadow-sm" id="btn-topic1">الشعر السياسي</button>
+            <button onclick="switchTab('topic2')" class="nav-btn bg-white text-emerald-900 border-2 border-emerald-200 hover:border-emerald-600 px-6 py-3 rounded-xl font-bold transition shadow-sm" id="btn-topic2">الشعر المهجري</button>
+            <button onclick="switchTab('topic3')" class="nav-btn bg-white text-emerald-900 border-2 border-emerald-200 hover:border-emerald-600 px-6 py-3 rounded-xl font-bold transition shadow-sm" id="btn-topic3">الشعر الحر (التفعيلة)</button>
+            <button onclick="switchTab('topic4')" class="nav-btn bg-white text-emerald-900 border-2 border-emerald-200 hover:border-emerald-600 px-6 py-3 rounded-xl font-bold transition shadow-sm" id="btn-topic4">الشعر الاجتماعي</button>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-8 max-w-5xl">
+
+        <section id="topic1" class="tab-content active">
+            <div class="card border-t-4 border-emerald-600">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-black text-gray-800">الموضوع الأول: الشعر السياسي التحرري</h2>
+                    <p class="text-gray-500 mt-2">الشاعر: محمود درويش</p>
+                </div>
+
+                <div class="bg-amber-50 rounded-lg p-6 mb-8 border border-amber-200 poem-font shadow-inner">
+                    <div class="poem-line"><span class="line-number">1</span><span class="hemistich">بيـتي على الأوراسِ كـان مُبـاحَا</span><span class="hemistich">يسـتصرخُ الدّنيـا مسـاءَ صَباحَا</span></div>
+                    <div class="poem-line"><span class="line-number">2</span><span class="hemistich">وتــرابُ أرضـي مـن دمـي مَعشوشبٌ</span><span class="hemistich">لِكــي يشــربَ الغربـاءُ منـهُ الرّاحَـا</span></div>
+                    <div class="poem-line"><span class="line-number">3</span><span class="hemistich">أقداحُهــم عظــامُ جــدٍّ ثائــرٍ</span><span class="hemistich">قتلوهُ، والتّقتيــلُ كــانَ مُبـاحَـا</span></div>
+                    <div class="poem-line"><span class="line-number">4</span><span class="hemistich">وتقيّــأت باريسُ كــلّ ذئابِهــا</span><span class="hemistich">لتمـدّنَ المتـوحّــش الفـلاّحَــا</span></div>
+                    <div class="poem-line"><span class="line-number">5</span><span class="hemistich">ولا بـأس إن جـاعـت بُنيّـة عاملٍ</span><span class="hemistich">فالجـوعُ أحـلى نعمـةٍ وسـماحَــا</span></div>
+                    <div class="text-center my-4 font-bold tracking-widest text-gray-400">* * *</div>
+                    <div class="poem-line"><span class="line-number">6</span><span class="hemistich">أنـا من ترابـك يـا جـزائـرُ</span><span class="hemistich">عُفّـرتُ، مرّغـتُ المشاعـر</span></div>
+                    <div class="poem-line"><span class="line-number">7</span><span class="hemistich">أنـا قبلما أعطيتِني نـور الحيـاة</span><span class="hemistich">ولـدْتُ ثـائـر</span></div>
+                    <div class="poem-line"><span class="line-number">8</span><span class="hemistich">فالوحـشُ يقتل ثائـراً</span><span class="hemistich">والأرضُ تنبـت ألفَ ثائـر</span></div>
+                    <div class="poem-line"><span class="line-number">9</span><span class="hemistich">وملاحـمُ الدّم في ترابـكِ مالهـا</span><span class="hemistich">فينـا أواخــر</span></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-brain ml-2 text-emerald-600"></i>البناء الفكري (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>ما القضية التي يعالجها الشاعر في نصه؟ وما الدافع الذي جعله يتغنى بها رغم انتمائه الجغرافي المختلف؟</li>
+                            <li>كشف الشاعر عن وحشية المستعمر وادعاءاته الكاذبة. استخرج من النص ما يدل على ذلك، مبيناً موقف الشاعر منها.</li>
+                            <li>ما دلالة توظيف الشاعر لكلمتي (الأوراس، الجزائر) في قصيدته؟ وما علاقة ذلك بوطنه الأم؟</li>
+                            <li>في الأبيات الأخيرة (من 6 إلى 9) نبرة تحدٍّ وإصرار. وضح ذلك مبرزاً أثرها في نفسية المتلقي.</li>
+                            <li>لخص مضمون القصيدة بأسلوبك الخاص مراعياً تقنية التلخيص.</li>
+                        </ol>
+                    </div>
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-pen-nib ml-2 text-emerald-600"></i>البناء اللغوي (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>استخرج من النص حقلين دلاليين متضادين (حقل المعاناة، وحقل الثورة والتحدي)، ومثل لكل منهما بلفظتين.</li>
+                            <li>أعرب ما تحته خط إعراب مفردات (إعراباً افتراضياً: مباحاً في البيت 1، الجزائر في البيت 6)، وما بين قوسين إعراب جمل (إن جاعت في البيت 5).</li>
+                            <li>في العبارتين الآتيتين صورتان بيانيتان، حدد نوعيهما واشرحهما مبيناً سر بلاغتهما:
+                                <ul class="list-disc list-inside mt-2 text-gray-600 text-base">
+                                    <li>"يستصرخ الدنيا" (البيت 1).</li>
+                                    <li>"تقيأت باريس كل ذئابها" (البيت 4).</li>
+                                </ul>
+                            </li>
+                            <li>حدد الضمير البارز في الأسطر الثلاثة الأخيرة (7، 8، 9)، وبيّن عائده ودوره في اتساق النص.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topic2" class="tab-content">
+            <div class="card border-t-4 border-emerald-600">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-black text-gray-800">الموضوع الثاني: الشعر المهجري (النزعة الإنسانية)</h2>
+                    <p class="text-gray-500 mt-2">الشاعر: إيليا أبو ماضي</p>
+                </div>
+
+                <div class="bg-amber-50 rounded-lg p-6 mb-8 border border-amber-200 poem-font shadow-inner">
+                    <div class="poem-line"><span class="line-number">1</span><span class="hemistich">قـال: السّـماءُ كئيبـةٌ وتجهّمـا</span><span class="hemistich">قلتُ: ابتسمْ، يكفـي التجهّمُ في السّما !</span></div>
+                    <div class="poem-line"><span class="line-number">2</span><span class="hemistich">قال: الصِّـبا ولّـى! فقلتُ له: ابتسمْ</span><span class="hemistich">لـن يرجعَ الأسفُ الصِّـبا المتصرّمَا</span></div>
+                    <div class="poem-line"><span class="line-number">3</span><span class="hemistich">قـال: التّجـارةُ في صِراعٍ هائلٍ</span><span class="hemistich">مثـلُ المسافرِ كاد يقتلـهُ الظَّـما</span></div>
+                    <div class="poem-line"><span class="line-number">4</span><span class="hemistich">قلتُ: ابتسمْ، مـا أنـت جـالب دائها</span><span class="hemistich">وشـفائهـا، فإذا ابتسمـت فربّمـا</span></div>
+                    <div class="poem-line"><span class="line-number">5</span><span class="hemistich">قال: العِـدى حولي علـتْ صيحاتُهم</span><span class="hemistich">أَأُسَـرُّ والأعداءُ حولي في الحِمـى؟</span></div>
+                    <div class="poem-line"><span class="line-number">6</span><span class="hemistich">قلتُ: ابتسمْ، لم يطلبوكَ بذمّهـمْ</span><span class="hemistich">لـو لم تكـن منهـم أجلَّ وأعظمَا !</span></div>
+                    <div class="poem-line"><span class="line-number">7</span><span class="hemistich">قال: اللّيالـي جرّعتني علقمـاً</span><span class="hemistich">قلتُ: ابتسمْ ولئن جـرعت العلقمـا</span></div>
+                    <div class="poem-line"><span class="line-number">8</span><span class="hemistich">فَلَعـلَّ غيرك إن رآك مُـرَنّمـاً</span><span class="hemistich">طـرح الكآبةَ جـانبـاً وترنّمـا</span></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-brain ml-2 text-emerald-600"></i>البناء الفكري (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>يقوم النص على حوار بين طرفين متناقضين، حدد صفات كل طرف مبرزاً الغاية من هذا الحوار.</li>
+                            <li>ما هي مبررات الكآبة التي ساقها المتشائم في النص؟ وكيف فندها الشاعر؟</li>
+                            <li>يعكس النص فلسفة الشاعر ومدرسته الأدبية. سمّ المدرسة التي ينتمي إليها الشاعر، واذكر ثلاثة من مبادئها المجسدة في القصيدة.</li>
+                            <li>استخرج من النص قيمتين بارزتين مبيناً موطنهما.</li>
+                            <li>انثر مضمون الأبيات الثلاثة الأخيرة بأسلوبك الخاص محافظاً على المضمون.</li>
+                        </ol>
+                    </div>
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-pen-nib ml-2 text-emerald-600"></i>البناء اللغوي (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>يهيمن على النص أسلوبان من أساليب الإنشاء. استخرج مثالين مختلفين بصيغتيهما، وبين غرضهما البلاغي.</li>
+                            <li>اشرح الصورة البيانية في قول الشاعر: "السماء كئيبة" (البيت 1)، و "جرعتني علقما" (البيت 7)، ثم بين سر بلاغتهما.</li>
+                            <li>استخرج من البيت الأخير (البيت 8) محسناً بديعياً معنوياً، مبيناً نوعه وأثره في المعنى.</li>
+                            <li>ما دور الفعل الأمر (ابتسم) في بناء هيكل القصيدة وتحقيق اتساقها؟</li>
+                            <li>أعرب ما تحته خط (المتصرما، المتشائم -إعراب افتراضي-)، ومحل الجمل الواقعة بين قوسين (يكفي التجهم، إن رآك مرنما).</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topic3" class="tab-content">
+            <div class="card border-t-4 border-emerald-600">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-black text-gray-800">الموضوع الثالث: الشعر الحر (ظاهرة الحزن والألم)</h2>
+                    <p class="text-gray-500 mt-2">الشاعر: فاروق جويدة</p>
+                </div>
+
+                <div class="bg-amber-50 rounded-lg p-6 mb-8 border border-amber-200 poem-font shadow-inner">
+                    <div class="free-verse"><span class="line-number inline-block w-8">1</span>وأتيتُ يوماً للمدينة كالغريبْ ...</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">2</span>ورنين صوت أبي يهز مسامعي</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">3</span>وسط الضباب وفي الزحام..</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">4</span>يهزني في مضجعي..</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">5</span>ومدينتي الحيرى ضباب في ضباب...</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">6</span>أحشاؤها حبلى بطفل، غير معروف الهوية</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">7</span>أحزانها كرماد أنثى، ربما كانت ضحية</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">8</span>أنفاسها كالقيد يعصف بالسجين</div>
+                    <div class="text-center my-4 font-bold tracking-widest text-gray-400">* * *</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">9</span>هربوا إلى الموتى أرادوا الصمت....</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">10</span>في دنيا الكلام</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">11</span>ما أثقل الدنيا.... وكل الناس تحيا ... بالكلام !!</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">12</span>جثث من الأحياء نامت فوق أشلاء الرصيف</div>
+                    <div class="free-verse"><span class="line-number inline-block w-8">13</span>ماتوا يريدون الرغيف</div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-brain ml-2 text-emerald-600"></i>البناء الفكري (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>كيف تبدو صورة "المدينة" في نظر الشاعر؟ وما هي مشاعره تجاهها؟</li>
+                            <li>في النص مأساة مزدوجة (فردية وجماعية). وضح ذلك معتمداً على الأسطر الشعرية.</li>
+                            <li>انتقد الشاعر ظاهرة التزييف وفقدان القيم في المجتمع. أين يظهر ذلك في المقطع الثاني؟</li>
+                            <li>يعكس النص بعض مظاهر التجديد في الشعر العربي المعاصر. اذكر ثلاثة منها مجسدة في النص (من حيث الشكل والمضمون).</li>
+                            <li>ما النمط الغالب على النص؟ اذكر مؤشرين له مع التمثيل.</li>
+                        </ol>
+                    </div>
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-pen-nib ml-2 text-emerald-600"></i>البناء اللغوي (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>الرمز ظاهرة بارزة في الشعر الحر. استخرج رمزين من النص (مثل: الضباب، الرغيف) واشرح دلالتهما.</li>
+                            <li>اعتمد الشاعر على تكرار بعض الألفاظ (الضباب، الكلام). ما دور هذا التكرار في بناء النص واتساقه؟</li>
+                            <li>اشرح الصورة البيانية التالية وبين نوعها وبلاغتها: "أحشاؤها حبلى بطفل".</li>
+                            <li>أعرب الكلمات الآتية إعراب مفردات: يوماً (السطر 1)، جثثٌ (السطر 12).</li>
+                            <li>بين محل الجمل الآتية من الإعراب: (يهز مسامعي) في السطر 2، (يريدون الرغيف) في السطر 13.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topic4" class="tab-content">
+            <div class="card border-t-4 border-emerald-600">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-black text-gray-800">الموضوع الرابع: الشعر الاجتماعي (الإصلاحي)</h2>
+                    <p class="text-gray-500 mt-2">الشاعر: إيليا أبو ماضي (في نقد الفوارق الطبقية)</p>
+                </div>
+
+                <div class="bg-amber-50 rounded-lg p-6 mb-8 border border-amber-200 poem-font shadow-inner">
+                    <div class="poem-line"><span class="line-number">1</span><span class="hemistich">ويـا عُـقلاءَ العـربِ هـذا زمـانُكـم</span><span class="hemistich">فـكـونـوا لمـن ضلّ المَحجّـة هـاديَا</span></div>
+                    <div class="poem-line"><span class="line-number">2</span><span class="hemistich">إذا عـذر الأعمـى الـورى في ضلالِـه</span><span class="hemistich">فـلا يعـذرونَ النّاظـرَ المتعـاميَـا</span></div>
+                    <div class="poem-line"><span class="line-number">3</span><span class="hemistich">أرى ظـلماتٍ مطـبقاتٍ حوالكـم</span><span class="hemistich">فـإن تطـلعوا فيها رأيـت الدّراريَـا</span></div>
+                    <div class="poem-line"><span class="line-number">4</span><span class="hemistich">ويـا أيّها الجـالون إنّ بلادكـم</span><span class="hemistich">تُناديكـم لـو تسمعـون منـاديَـا</span></div>
+                    <div class="poem-line"><span class="line-number">5</span><span class="hemistich">وبـات ذووكم يجهـلون مصـيرهم</span><span class="hemistich">وسـاق إليهـم جـيشه الجـوع غـازيا</span></div>
+                    <div class="poem-line"><span class="line-number">6</span><span class="hemistich">من العـارِ أن يغشى الرّقادُ جفونَكم</span><span class="hemistich">على حين يغشى الدّمع تـلك المآقيـا</span></div>
+                    <div class="poem-line"><span class="line-number">7</span><span class="hemistich">من العـارِ أن يكسو الحريرُ جسومَكم</span><span class="hemistich">ولـم تبقِ منهـم شدّةُ الضّنـك كاسيَـا</span></div>
+                    <div class="poem-line"><span class="line-number">8</span><span class="hemistich">إذا المـالُ لم يُنفقْـهُ في الخيـر ربُّـهُ</span><span class="hemistich">رآهُ عـليه العالمـون مخـازيَـا</span></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-brain ml-2 text-emerald-600"></i>البناء الفكري (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>إلى من يوجه الشاعر خطابه في القصيدة؟ وما الذي يطلبه منهم؟</li>
+                            <li>صوّر الشاعر التفاوت الطبقي في المجتمع العربي بأسلوب مقارن. استخرج الأبيات الدالة على ذلك واشرحها.</li>
+                            <li>ما هي النظرة التي يحملها الشاعر للمال في البيت الأخير؟ وهل توافقه الرأي؟ علل.</li>
+                            <li>اعتمد الشاعر على التوبيخ واستنهاض الهمم. استخرج عبارة دالة على التوبيخ مبيناً أثرها في المعنى.</li>
+                            <li>ضع فكرة عامة مناسبة للنص، ثم قسمه إلى وحدتين دلاليتين معنوناً كل وحدة.</li>
+                        </ol>
+                    </div>
+                    <div>
+                        <h3 class="section-title"><i class="fa-solid fa-pen-nib ml-2 text-emerald-600"></i>البناء اللغوي (10 نقاط)</h3>
+                        <ol class="question-list">
+                            <li>تكررت عبارة "من العار أن" في البيتين 6 و 7. سمّ هذه الظاهرة، وبيّن وظيفتها التعبيرية في النص.</li>
+                            <li>القصيدة غنية بالمحسنات البديعية. استخرج طباقاً من البيت 7، وبين نوعه وأثره البلاغي.</li>
+                            <li>اشرح الصورة البيانية الآتية مبيناً نوعها وسر جمالها: "ساق إليهم جيشه الجوع غازيا" (البيت 5).</li>
+                            <li>أعرب الكلمات الآتية إعراب مفردات: (هادياً) في البيت 1، و (العالمون) في البيت 8.</li>
+                            <li>حدد المحل الإعرابي للجملتين: (لو تسمعون مناديا) في البيت 4، و (لم ينفقه في الخير ربه) في البيت 8.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-300 py-8 text-center text-sm mt-8 border-t-4 border-emerald-500">
+        <p class="font-black text-xl text-white mb-2"><i class="fa-solid fa-feather-pointed text-yellow-400 ml-2"></i>منصة نوفل التعليمية</p>
+        <p>بوابتك نحو الامتياز في شهادة البكالوريا - قسم الأدب العربي</p>
+    </footer>
+
+    <script>
+        function switchTab(tabId) {
+            // إخفاء المحتوى
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            // تصفير ستايل الأزرار
+            document.querySelectorAll('.nav-btn').forEach(el => {
+                el.classList.remove('bg-emerald-600', 'text-white', 'border-emerald-600');
+                el.classList.add('bg-white', 'text-emerald-900', 'border-emerald-200');
+            });
+            
+            // إظهار القسم المطلوب
+            document.getElementById(tabId).classList.add('active');
+            
+            // تفعيل الزر المطلوب
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.classList.remove('bg-white', 'text-emerald-900', 'border-emerald-200');
+            activeBtn.classList.add('bg-emerald-600', 'text-white', 'border-emerald-600');
+        }
+    </script>
+</body>
+</html>
